@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+<defs>
+  <linearGradient id="bg" x1="70" y1="32" x2="1110" y2="650" gradientUnits="userSpaceOnUse"><stop stop-color="#20374C"/><stop offset=".54" stop-color="#132435"/><stop offset="1" stop-color="#0D1723"/></linearGradient>
+  <linearGradient id="screen" x1="92" y1="70" x2="820" y2="545" gradientUnits="userSpaceOnUse"><stop stop-color="#172B3E"/><stop offset="1" stop-color="#0D1825"/></linearGradient>
+  <linearGradient id="hero" x1="545" y1="240" x2="800" y2="440" gradientUnits="userSpaceOnUse"><stop stop-color="#355D82"/><stop offset="1" stop-color="#182F45"/></linearGradient>
+  <linearGradient id="blue" x1="150" y1="0" x2="850" y2="650" gradientUnits="userSpaceOnUse"><stop stop-color="#8CC1F1"/><stop offset="1" stop-color="#4D8EC9"/></linearGradient>
+  <filter id="shadow" x="0" y="0" width="1200" height="675" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="24"/></filter>
+</defs>
+<rect width="1200" height="675" rx="26" fill="url(#bg)"/>
+<ellipse cx="520" cy="585" rx="430" ry="50" fill="#4D8EC9" opacity=".17" filter="url(#shadow)"/>
+<!-- desktop browser -->
+<rect x="60" y="52" width="850" height="520" rx="24" fill="#08111B" stroke="#52799C" stroke-width="3"/>
+<rect x="76" y="69" width="818" height="485" rx="13" fill="url(#screen)"/>
+<path d="M89 69h792a13 13 0 0 1 13 13v35H76V82a13 13 0 0 1 13-13Z" fill="#263B50"/>
+<circle cx="102" cy="93" r="5.5" fill="#E98B88"/><circle cx="121" cy="93" r="5.5" fill="#E5BD75"/><circle cx="140" cy="93" r="5.5" fill="#80B99A"/>
+<rect x="174" y="83" width="470" height="20" rx="10" fill="#132638" stroke="#45617A"/>
+<text x="190" y="97" fill="#A5B9CC" font-size="10" font-family="Arial,sans-serif">yourbusiness.com</text>
+<!-- site nav -->
+<rect x="97" y="131" width="774" height="49" fill="#13273A"/>
+<rect x="117" y="145" width="24" height="21" rx="6" fill="#78A9D8"/>
+<path d="M124 160v-7l5-4 5 4v7" stroke="#0D1C2A" stroke-width="2" stroke-linejoin="round"/>
+<rect x="153" y="149" width="92" height="8" rx="4" fill="#ECF3F8"/>
+<rect x="551" y="151" width="46" height="6" rx="3" fill="#A4B6C7"/><rect x="615" y="151" width="44" height="6" rx="3" fill="#A4B6C7"/><rect x="676" y="151" width="42" height="6" rx="3" fill="#A4B6C7"/>
+<rect x="751" y="139" width="99" height="28" rx="8" fill="#78A9D8"/>
+<text x="765" y="157" fill="#0C1B29" font-size="10" font-weight="700" font-family="Arial,sans-serif">GET IN TOUCH</text>
+<!-- homepage hero -->
+<rect x="97" y="180" width="774" height="263" fill="#182F45"/>
+<text x="128" y="235" fill="#8CBCE8" font-size="12" font-weight="700" letter-spacing="2" font-family="Arial,sans-serif">A STRONGER ONLINE PRESENCE</text>
+<text x="128" y="286" fill="#F1F4F3" font-size="37" font-weight="700" font-family="Arial,sans-serif">A website built</text>
+<text x="128" y="329" fill="#F1F4F3" font-size="37" font-weight="700" font-family="Arial,sans-serif">around your business.</text>
+<rect x="128" y="351" width="295" height="8" rx="4" fill="#A5B2BF" opacity=".85"/>
+<rect x="128" y="369" width="262" height="8" rx="4" fill="#A5B2BF" opacity=".5"/>
+<rect x="128" y="394" width="132" height="34" rx="8" fill="#78A9D8"/>
+<text x="148" y="415" fill="#102235" font-size="11" font-weight="700" font-family="Arial,sans-serif">EXPLORE SERVICES</text>
+<!-- visual hero composition -->
+<rect x="520" y="205" width="324" height="211" rx="12" fill="url(#hero)"/>
+<circle cx="733" cy="258" r="78" fill="#5E91BD" opacity=".2"/>
+<path d="M544 375 604 291l48 48 53-82 111 118H544Z" fill="#456B8D"/>
+<path d="M598 374V303h53v71m17 0V266h65v108m18 0V291h44v83" fill="#19344C"/>
+<path d="M607 314h10m-10 15h10m-10 15h10m52-64h11m-11 15h11m-11 15h11m-11 15h11m-11 15h11m66-49h9m-9 15h9m-9 15h9" stroke="#93BBDD" stroke-width="4" opacity=".78"/>
+<path d="M520 385h324" stroke="#78A9D8" stroke-width="2" opacity=".65"/>
+<!-- lower content cards -->
+<rect x="97" y="459" width="774" height="76" fill="#102132"/>
+<rect x="119" y="477" width="224" height="42" rx="8" fill="#1C344A"/>
+<rect x="135" y="488" width="26" height="20" rx="4" fill="#335B7D"/>
+<rect x="172" y="486" width="124" height="7" rx="3.5" fill="#DBE7F1"/>
+<rect x="172" y="501" width="91" height="6" rx="3" fill="#829DB5"/>
+<rect x="357" y="477" width="224" height="42" rx="8" fill="#1C344A"/>
+<rect x="373" y="488" width="26" height="20" rx="4" fill="#335B7D"/>
+<rect x="410" y="486" width="124" height="7" rx="3.5" fill="#DBE7F1"/>
+<rect x="410" y="501" width="91" height="6" rx="3" fill="#829DB5"/>
+<rect x="595" y="477" width="254" height="42" rx="8" fill="#1C344A"/>
+<rect x="611" y="488" width="26" height="20" rx="4" fill="#335B7D"/>
+<rect x="648" y="486" width="143" height="7" rx="3.5" fill="#DBE7F1"/>
+<rect x="648" y="501" width="106" height="6" rx="3" fill="#829DB5"/>
+<!-- laptop base -->
+<path d="M39 574h891l-40 26H77l-38-26Z" fill="#829DB5"/>
+<path d="M39 574h891" stroke="#D1E0EB" stroke-width="3"/>
+<rect x="412" y="580" width="144" height="8" rx="4" fill="#526B82"/>
+<!-- mobile responsive preview -->
+<rect x="944" y="120" width="207" height="436" rx="30" fill="#070E16" stroke="#789BB8" stroke-width="4"/>
+<rect x="958" y="145" width="179" height="386" rx="18" fill="#14283B"/>
+<rect x="1010" y="132" width="74" height="6" rx="3" fill="#789BB8"/>
+<rect x="974" y="165" width="25" height="23" rx="6" fill="#78A9D8"/>
+<path d="M981 183v-8l6-5 6 5v8" stroke="#102235" stroke-width="2" stroke-linejoin="round"/>
+<rect x="1008" y="173" width="83" height="7" rx="3.5" fill="#DCE8F1"/>
+<path d="M1111 172h13m-13 6h13m-13 6h13" stroke="#B9C9D6" stroke-width="3" stroke-linecap="round"/>
+<rect x="974" y="205" width="147" height="166" rx="9" fill="#1A344B"/>
+<text x="987" y="238" fill="#F1F4F3" font-size="18" font-weight="700" font-family="Arial,sans-serif">Make a</text>
+<text x="987" y="260" fill="#F1F4F3" font-size="18" font-weight="700" font-family="Arial,sans-serif">great first</text>
+<text x="987" y="282" fill="#F1F4F3" font-size="18" font-weight="700" font-family="Arial,sans-serif">impression.</text>
+<rect x="987" y="300" width="112" height="5" rx="2.5" fill="#8FA9C0"/>
+<rect x="987" y="312" width="92" height="5" rx="2.5" fill="#607F9B"/>
+<rect x="987" y="335" width="111" height="24" rx="6" fill="#78A9D8"/>
+<text x="1001" y="351" fill="#102235" font-size="8" font-weight="700" font-family="Arial,sans-serif">CONTACT US</text>
+<rect x="974" y="385" width="147" height="55" rx="8" fill="#1B354C"/>
+<rect x="987" y="398" width="25" height="25" rx="6" fill="#335B7D"/>
+<rect x="1020" y="399" width="84" height="6" rx="3" fill="#DBE7F1"/>
+<rect x="1020" y="413" width="66" height="5" rx="2.5" fill="#809BB3"/>
+<rect x="974" y="452" width="147" height="55" rx="8" fill="#1B354C"/>
+<rect x="987" y="465" width="25" height="25" rx="6" fill="#335B7D"/>
+<rect x="1020" y="466" width="84" height="6" rx="3" fill="#DBE7F1"/>
+<rect x="1020" y="480" width="66" height="5" rx="2.5" fill="#809BB3"/>
+<text x="944" y="608" fill="#A5B2BF" font-size="13" letter-spacing="2" font-family="Arial,sans-serif">DESKTOP + MOBILE</text>
+<path d="M909 325h25" stroke="url(#blue)" stroke-width="3" stroke-linecap="round"/>
+<circle cx="909" cy="325" r="5" fill="#78A9D8"/>
+</svg>

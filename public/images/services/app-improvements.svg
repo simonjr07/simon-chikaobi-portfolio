@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#20384e"/><stop offset=".55" stop-color="#142638"/><stop offset="1" stop-color="#0b1521"/></linearGradient>
+ <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#1c3449"/><stop offset="1" stop-color="#122638"/></linearGradient>
+ <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#8dc1ed"/><stop offset="1" stop-color="#4388c4"/></linearGradient>
+ <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="34"/></filter>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<ellipse cx="616" cy="340" rx="470" ry="240" fill="#2877b6" opacity=".2" filter="url(#glow)"/>
+<!-- app window -->
+<rect x="55" y="55" width="1090" height="565" rx="24" fill="#080f19" stroke="#6688a5" stroke-width="3"/>
+<rect x="70" y="70" width="1060" height="535" rx="14" fill="#102235"/>
+<path d="M84 70h1032a14 14 0 0 1 14 14v36H70V84a14 14 0 0 1 14-14Z" fill="#263d52"/>
+<circle cx="96" cy="94" r="6" fill="#e78d87"/><circle cx="117" cy="94" r="6" fill="#e7bd72"/><circle cx="138" cy="94" r="6" fill="#80bf98"/>
+<rect x="166" y="82" width="421" height="23" rx="11" fill="#14283a" stroke="#526d85"/>
+<text x="184" y="98" fill="#b3c4d2" font-family="Arial,sans-serif" font-size="11">workspace.yourbusiness.com / application</text>
+<!-- title and intro -->
+<text x="103" y="162" fill="#f1f4f3" font-family="Arial,sans-serif" font-size="25" font-weight="700">A better experience, built on what exists.</text>
+<text x="103" y="188" fill="#9fb3c6" font-family="Arial,sans-serif" font-size="13">Improve reliability, simplify workflows, and make the product easier to use.</text>
+<rect x="943" y="140" width="154" height="38" rx="9" fill="#275d8b"/>
+<text x="1020" y="164" text-anchor="middle" fill="#f4f8fb" font-family="Arial,sans-serif" font-size="12" font-weight="700">VIEW RELEASE</text>
+<!-- before card -->
+<rect x="96" y="220" width="434" height="300" rx="15" fill="#182a39" stroke="#53677a" stroke-width="2"/>
+<rect x="96" y="220" width="434" height="44" rx="15" fill="#293b4a"/>
+<text x="120" y="248" fill="#c4d0d9" font-family="Arial,sans-serif" font-size="14" font-weight="700">BEFORE</text>
+<rect x="443" y="233" width="65" height="20" rx="10" fill="#594c4b"/>
+<text x="475" y="247" text-anchor="middle" fill="#f1c5b8" font-family="Arial,sans-serif" font-size="9" font-weight="700">LEGACY</text>
+<rect x="118" y="285" width="390" height="210" rx="9" fill="#1d303e" stroke="#405363"/>
+<rect x="135" y="302" width="95" height="9" rx="2" fill="#8798a4" opacity=".75"/>
+<rect x="135" y="324" width="350" height="7" rx="2" fill="#657987"/>
+<rect x="135" y="340" width="322" height="7" rx="2" fill="#657987"/>
+<rect x="135" y="356" width="270" height="7" rx="2" fill="#657987"/>
+<rect x="135" y="381" width="157" height="89" rx="5" fill="#2b3e4c"/>
+<rect x="306" y="381" width="180" height="36" rx="5" fill="#2b3e4c"/>
+<rect x="306" y="426" width="180" height="44" rx="5" fill="#2b3e4c"/>
+<g fill="#8999a6"><circle cx="146" cy="402" r="4"/><circle cx="146" cy="423" r="4"/><circle cx="146" cy="444" r="4"/></g>
+<g fill="#718493"><rect x="160" y="398" width="109" height="5" rx="2"/><rect x="160" y="419" width="93" height="5" rx="2"/><rect x="160" y="440" width="102" height="5" rx="2"/></g>
+<text x="119" y="547" fill="#a6b6c3" font-family="Arial,sans-serif" font-size="12">Crowded layout · Inconsistent flow · Hard to scan</text>
+<!-- center transition -->
+<circle cx="600" cy="367" r="43" fill="#1d3b55" stroke="#5d9dd2" stroke-width="2"/>
+<path d="M578 367h42m-16-16 16 16-16 16" fill="none" stroke="#a8d4f4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- after card -->
+<rect x="670" y="220" width="434" height="300" rx="15" fill="#142c40" stroke="#5a9bd0" stroke-width="2"/>
+<rect x="670" y="220" width="434" height="44" rx="15" fill="#213e56"/>
+<text x="694" y="248" fill="#f1f4f3" font-family="Arial,sans-serif" font-size="14" font-weight="700">AFTER</text>
+<rect x="1017" y="233" width="65" height="20" rx="10" fill="#245d56"/>
+<text x="1049" y="247" text-anchor="middle" fill="#b6f0d9" font-family="Arial,sans-serif" font-size="9" font-weight="700">IMPROVED</text>
+<rect x="692" y="285" width="390" height="210" rx="9" fill="#112539" stroke="#36546c"/>
+<rect x="709" y="302" width="104" height="9" rx="4" fill="#dceaf4"/>
+<rect x="965" y="295" width="98" height="24" rx="7" fill="#2e6b9b"/>
+<rect x="709" y="329" width="107" height="58" rx="8" fill="#1c3c56"/>
+<rect x="825" y="329" width="107" height="58" rx="8" fill="#1c3c56"/>
+<rect x="941" y="329" width="121" height="58" rx="8" fill="#1c3c56"/>
+<g fill="#92b8d6" font-family="Arial,sans-serif" font-size="9"><text x="720" y="347">TASKS</text><text x="836" y="347">USERS</text><text x="952" y="347">UPTIME</text></g>
+<g fill="#f1f5f8" font-family="Arial,sans-serif" font-size="20" font-weight="700"><text x="720" y="374">24</text><text x="836" y="374">128</text><text x="952" y="374">99.9%</text></g>
+<rect x="709" y="399" width="353" height="81" rx="7" fill="#1a344a"/>
+<text x="724" y="420" fill="#eff4f8" font-family="Arial,sans-serif" font-size="11" font-weight="700">Recent activity</text>
+<g stroke="#34546e" stroke-width="1"><path d="M723 431h325m-325 20h325m-325 20h325"/></g>
+<g fill="#b8c9d7" font-family="Arial,sans-serif" font-size="9"><text x="726" y="445">Customer request</text><text x="726" y="465">New booking</text><text x="726" y="485">Updated record</text></g>
+<g fill="#6fd6ae"><circle cx="1035" cy="442" r="4"/><circle cx="1035" cy="462" r="4"/><circle cx="1035" cy="482" r="4"/></g>
+<text x="693" y="547" fill="#a6c5df" font-family="Arial,sans-serif" font-size="12">Clear hierarchy · Faster workflows · Better usability</text>
+<!-- improvement checklist ribbon -->
+<rect x="191" y="572" width="818" height="39" rx="11" fill="#17354d" stroke="#3e6d93"/>
+<g font-family="Arial,sans-serif" font-size="12" fill="#e7f0f6" font-weight="700">
+ <text x="225" y="596">✓  PERFORMANCE</text><text x="420" y="596">✓  BUG FIXES</text><text x="590" y="596">✓  NEW FEATURES</text><text x="793" y="596">✓  BETTER UX</text>
+</g>
+</svg>

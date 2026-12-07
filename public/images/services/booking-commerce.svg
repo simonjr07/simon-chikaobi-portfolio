@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#20384e"/><stop offset=".54" stop-color="#142738"/><stop offset="1" stop-color="#0b1521"/></linearGradient>
+ <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#1c344a"/><stop offset="1" stop-color="#122638"/></linearGradient>
+ <linearGradient id="accent" x2="1" y2="1"><stop stop-color="#95c7ef"/><stop offset="1" stop-color="#4d91ca"/></linearGradient>
+ <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="35"/></filter>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<ellipse cx="605" cy="345" rx="460" ry="240" fill="#2875b2" opacity=".23" filter="url(#glow)"/>
+<!-- browser frame -->
+<rect x="55" y="48" width="1090" height="574" rx="26" fill="#080f19" stroke="#6587a5" stroke-width="3"/>
+<rect x="69" y="62" width="1062" height="546" rx="16" fill="#112234"/>
+<path d="M85 62h1030a16 16 0 0 1 16 16v37H69V78a16 16 0 0 1 16-16Z" fill="#263d52"/>
+<circle cx="94" cy="89" r="6" fill="#e78d87"/><circle cx="115" cy="89" r="6" fill="#e7bd72"/><circle cx="136" cy="89" r="6" fill="#80bf98"/>
+<rect x="166" y="77" width="465" height="23" rx="11" fill="#14283a" stroke="#526d85"/>
+<text x="185" y="93" font-family="Arial,sans-serif" font-size="11" fill="#b3c4d2">booking.yourbusiness.com / appointments</text>
+<!-- application header -->
+<rect x="69" y="115" width="1062" height="62" fill="#152b3f"/>
+<rect x="96" y="130" width="33" height="32" rx="9" fill="#4b88bb"/>
+<path d="M106 151v-10l7-6 7 6v10m-10 0v-7h7v7" stroke="#f3f7fa" stroke-width="2" fill="none"/>
+<text x="145" y="151" fill="#f1f4f3" font-family="Arial,sans-serif" font-size="18" font-weight="700">Book a service</text>
+<text x="870" y="151" fill="#adbfce" font-family="Arial,sans-serif" font-size="13">My appointments</text>
+<circle cx="1080" cy="146" r="17" fill="#29465f"/><circle cx="1080" cy="140" r="5" fill="#a9c1d5"/><path d="M1069 155q11-14 22 0" stroke="#a9c1d5" stroke-width="4" fill="none"/>
+<!-- stepper -->
+<g font-family="Arial,sans-serif">
+ <path d="M222 218h752" stroke="#385873" stroke-width="3"/>
+ <circle cx="222" cy="218" r="17" fill="#5b9bd1"/><circle cx="473" cy="218" r="17" fill="#31536f"/><circle cx="724" cy="218" r="17" fill="#31536f"/><circle cx="975" cy="218" r="17" fill="#31536f"/>
+ <g fill="#f4f7fa" text-anchor="middle" font-size="12" font-weight="700"><text x="222" y="222">1</text><text x="473" y="222">2</text><text x="724" y="222">3</text><text x="975" y="222">4</text></g>
+ <g fill="#dce6ef" font-size="13"><text x="197" y="251">Choose service</text><text x="442" y="251">Date &amp; time</text><text x="699" y="251">Your details</text><text x="952" y="251">Confirm</text></g>
+</g>
+<!-- service selector -->
+<rect x="96" y="278" width="445" height="293" rx="15" fill="url(#panel)" stroke="#36536c"/>
+<text x="122" y="315" fill="#f2f5f7" font-family="Arial,sans-serif" font-size="20" font-weight="700">Select your service</text>
+<text x="122" y="338" fill="#98aec1" font-family="Arial,sans-serif" font-size="12">Choose the option that works for you</text>
+<rect x="119" y="358" width="398" height="58" rx="10" fill="#1d3b55" stroke="#5596ca" stroke-width="2"/>
+<circle cx="153" cy="387" r="18" fill="#3b78aa"/><path d="M145 389q8-13 16 0m-8-12a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z" stroke="#eff5fa" stroke-width="1.8" fill="none"/>
+<text x="184" y="383" fill="#eff4f8" font-family="Arial,sans-serif" font-size="14" font-weight="700">Hair styling</text><text x="184" y="401" fill="#9eb6ca" font-family="Arial,sans-serif" font-size="11">45 minutes · From ₦15,000</text>
+<circle cx="485" cy="387" r="10" fill="#69b6ed"/><path d="m480 387 4 4 7-8" stroke="#0d2030" stroke-width="2.2" fill="none"/>
+<rect x="119" y="429" width="398" height="58" rx="10" fill="#142c40" stroke="#2e4a63"/>
+<circle cx="153" cy="458" r="18" fill="#284961"/><path d="M145 460q8-13 16 0m-8-12a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z" stroke="#b8c9d7" stroke-width="1.8" fill="none"/>
+<text x="184" y="454" fill="#e2eaf1" font-family="Arial,sans-serif" font-size="14" font-weight="700">Facial treatment</text><text x="184" y="472" fill="#91a8bb" font-family="Arial,sans-serif" font-size="11">60 minutes · From ₦22,000</text>
+<rect x="119" y="500" width="398" height="58" rx="10" fill="#142c40" stroke="#2e4a63"/>
+<circle cx="153" cy="529" r="18" fill="#284961"/><path d="M145 531q8-13 16 0m-8-12a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z" stroke="#b8c9d7" stroke-width="1.8" fill="none"/>
+<text x="184" y="525" fill="#e2eaf1" font-family="Arial,sans-serif" font-size="14" font-weight="700">Massage therapy</text><text x="184" y="543" fill="#91a8bb" font-family="Arial,sans-serif" font-size="11">60 minutes · From ₦28,000</text>
+<!-- calendar -->
+<rect x="559" y="278" width="342" height="293" rx="15" fill="url(#panel)" stroke="#36536c"/>
+<text x="584" y="315" fill="#f2f5f7" font-family="Arial,sans-serif" font-size="20" font-weight="700">Choose a date</text>
+<rect x="584" y="333" width="291" height="37" rx="8" fill="#112538" stroke="#35536d"/>
+<text x="600" y="357" fill="#e3ebf2" font-family="Arial,sans-serif" font-size="14" font-weight="700">December 2026</text>
+<path d="m838 347 6 5-6 5m-19-10-6 5 6 5" stroke="#a8bfd1" stroke-width="2" fill="none"/>
+<g fill="#93aabd" font-family="Arial,sans-serif" font-size="11" text-anchor="middle"><text x="608" y="397">M</text><text x="650" y="397">T</text><text x="692" y="397">W</text><text x="734" y="397">T</text><text x="776" y="397">F</text><text x="818" y="397">S</text><text x="860" y="397">S</text></g>
+<g fill="#dce5ed" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">
+ <text x="776" y="431">1</text><text x="818" y="431">2</text><text x="860" y="431">3</text>
+ <text x="608" y="469">4</text><text x="650" y="469">5</text><text x="692" y="469">6</text><text x="734" y="469">7</text><text x="776" y="469">8</text><text x="818" y="469">9</text><text x="860" y="469">10</text>
+ <text x="608" y="507">11</text><text x="650" y="507">12</text><text x="692" y="507">13</text><text x="734" y="507">14</text><text x="776" y="507">15</text><text x="818" y="507">16</text><text x="860" y="507">17</text>
+</g>
+<rect x="633" y="481" width="34" height="35" rx="8" fill="#4d91ca"/>
+<text x="650" y="504" fill="#fff" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" font-weight="700">12</text>
+<rect x="920" y="278" width="187" height="293" rx="15" fill="#172e43" stroke="#36536c"/>
+<text x="942" y="315" fill="#f2f5f7" font-family="Arial,sans-serif" font-size="17" font-weight="700">Your booking</text>
+<rect x="942" y="335" width="143" height="85" rx="9" fill="#243f56"/>
+<rect x="953" y="347" width="121" height="5" rx="2.5" fill="#7caed7"/>
+<rect x="953" y="361" width="90" height="5" rx="2.5" fill="#b6c8d7"/>
+<rect x="953" y="375" width="107" height="5" rx="2.5" fill="#b6c8d7"/>
+<rect x="953" y="389" width="75" height="5" rx="2.5" fill="#6a89a3"/>
+<text x="942" y="450" fill="#a8bdcf" font-family="Arial,sans-serif" font-size="11">Selected time</text>
+<text x="942" y="475" fill="#f1f4f3" font-family="Arial,sans-serif" font-size="18" font-weight="700">10:30 AM</text>
+<rect x="941" y="503" width="145" height="42" rx="9" fill="url(#accent)"/>
+<text x="1013" y="529" fill="#0d2031" font-family="Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">CONTINUE  →</text>
+</svg>

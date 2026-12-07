@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#20384e"/><stop offset=".52" stop-color="#112131"/><stop offset="1" stop-color="#0a1420"/></linearGradient>
+ <linearGradient id="screen" x2="0" y2="1"><stop stop-color="#172c40"/><stop offset="1" stop-color="#0e1d2c"/></linearGradient>
+ <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#8fc4f2"/><stop offset="1" stop-color="#4488c4"/></linearGradient>
+ <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="34"/></filter>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<ellipse cx="600" cy="340" rx="445" ry="255" fill="#2877b6" opacity=".23" filter="url(#glow)"/>
+<rect x="53" y="54" width="1094" height="567" rx="27" fill="#070e17" stroke="#6688a5" stroke-width="3"/>
+<rect x="68" y="69" width="1064" height="537" rx="16" fill="url(#screen)"/>
+<rect x="68" y="69" width="1064" height="48" rx="16" fill="#233a50"/>
+<circle cx="91" cy="93" r="6" fill="#e78d87"/><circle cx="112" cy="93" r="6" fill="#e7bd72"/><circle cx="133" cy="93" r="6" fill="#80bf98"/>
+<rect x="165" y="82" width="445" height="22" rx="11" fill="#132638" stroke="#49637b"/>
+<text x="182" y="97" fill="#a6bed2" font-family="Arial,sans-serif" font-size="11">app.yourbusiness.com / dashboard</text>
+<rect x="68" y="117" width="210" height="489" fill="#112336"/>
+<rect x="91" y="142" width="36" height="36" rx="10" fill="#3975a7"/>
+<path d="M101 166v-10l8-7 8 7v10m-12 0v-7h8v7" fill="none" stroke="#eaf3fa" stroke-width="2"/>
+<text x="140" y="165" fill="#edf3f8" font-family="Arial,sans-serif" font-size="18" font-weight="700">Operations</text>
+<rect x="87" y="202" width="174" height="42" rx="9" fill="#285d8c"/>
+<path d="M104 218h15v12h-15zm3-5v-4m9 4v-4" stroke="#e9f3fb" stroke-width="2" fill="none"/>
+<text x="131" y="229" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="700">Dashboard</text>
+<g fill="#a9bbcb" font-family="Arial,sans-serif" font-size="14">
+ <text x="131" y="279">Orders</text><text x="131" y="327">Bookings</text><text x="131" y="375">Customers</text><text x="131" y="423">Inventory</text><text x="131" y="471">Reports</text><text x="131" y="519">Settings</text>
+</g>
+<g stroke="#9cb2c5" stroke-width="2" fill="none" opacity=".85">
+ <path d="M101 266h17v17h-17z m0 48h17v17h-17z m0 48h17v17h-17z m0 48h17v17h-17z m0 48h17v17h-17z m0 48h17v17h-17z"/>
+</g>
+<text x="310" y="160" fill="#f1f4f3" font-family="Arial,sans-serif" font-size="25" font-weight="700">Business overview</text>
+<text x="310" y="184" fill="#9fb2c4" font-family="Arial,sans-serif" font-size="13">A clear view of the work happening across your business</text>
+<rect x="923" y="137" width="177" height="34" rx="8" fill="#1b3044" stroke="#415e78"/>
+<text x="941" y="159" fill="#dbe6ef" font-family="Arial,sans-serif" font-size="12">Last 30 days   ▾</text>
+<!-- KPI cards -->
+<g>
+ <rect x="307" y="207" width="245" height="107" rx="13" fill="#1c3349" stroke="#2b4963"/>
+ <rect x="570" y="207" width="245" height="107" rx="13" fill="#1c3349" stroke="#2b4963"/>
+ <rect x="833" y="207" width="267" height="107" rx="13" fill="#1c3349" stroke="#2b4963"/>
+ <g fill="#a9bdcf" font-family="Arial,sans-serif" font-size="13"><text x="330" y="238">TOTAL ORDERS</text><text x="593" y="238">ACTIVE BOOKINGS</text><text x="856" y="238">TOTAL REVENUE</text></g>
+ <g fill="#f3f6f8" font-family="Arial,sans-serif" font-size="30" font-weight="700"><text x="330" y="278">1,284</text><text x="593" y="278">428</text><text x="856" y="278">₦3.42m</text></g>
+ <g fill="#6fd6ae" font-family="Arial,sans-serif" font-size="12" font-weight="700"><text x="330" y="299">↗ 12.6% this month</text><text x="593" y="299">↗ 8.4% this month</text><text x="856" y="299">↗ 15.9% this month</text></g>
+</g>
+<!-- chart panel -->
+<rect x="307" y="333" width="514" height="244" rx="13" fill="#172c40" stroke="#2a455e"/>
+<text x="331" y="367" fill="#f1f4f3" font-family="Arial,sans-serif" font-size="17" font-weight="700">Orders over time</text>
+<text x="331" y="390" fill="#90a8bc" font-family="Arial,sans-serif" font-size="11">Weekly order activity</text>
+<g stroke="#2e475d" stroke-width="1"><path d="M340 430h450M340 466h450M340 502h450M340 538h450"/></g>
+<g fill="#4e94d1">
+ <rect x="355" y="492" width="25" height="46" rx="4"/><rect x="395" y="477" width="25" height="61" rx="4"/><rect x="435" y="466" width="25" height="72" rx="4"/><rect x="475" y="482" width="25" height="56" rx="4"/><rect x="515" y="447" width="25" height="91" rx="4"/><rect x="555" y="459" width="25" height="79" rx="4"/><rect x="595" y="432" width="25" height="106" rx="4"/><rect x="635" y="443" width="25" height="95" rx="4"/><rect x="675" y="417" width="25" height="121" rx="4"/><rect x="715" y="404" width="25" height="134" rx="4"/><rect x="755" y="386" width="25" height="152" rx="4"/>
+</g>
+<g fill="#8ea5ba" font-family="Arial,sans-serif" font-size="10"><text x="351" y="559">NOV 07</text><text x="433" y="559">NOV 14</text><text x="515" y="559">NOV 21</text><text x="597" y="559">NOV 28</text><text x="679" y="559">DEC 05</text><text x="750" y="559">DEC 07</text></g>
+<!-- activity panel -->
+<rect x="840" y="333" width="260" height="244" rx="13" fill="#172c40" stroke="#2a455e"/>
+<text x="862" y="367" fill="#f1f4f3" font-family="Arial,sans-serif" font-size="17" font-weight="700">Recent activity</text>
+<circle cx="970" cy="451" r="54" fill="none" stroke="#314d65" stroke-width="17"/>
+<circle cx="970" cy="451" r="54" fill="none" stroke="#4d9cdf" stroke-width="17" stroke-dasharray="279 340" transform="rotate(-90 970 451)" stroke-linecap="round"/>
+<text x="944" y="459" fill="#f4f7f9" font-family="Arial,sans-serif" font-size="23" font-weight="700">82%</text>
+<g font-family="Arial,sans-serif" font-size="11" fill="#a9bdcf"><text x="862" y="532">Completed</text><text x="1039" y="532" text-anchor="end" fill="#6fd6ae">82%</text><text x="862" y="550">In progress</text><text x="1039" y="550" text-anchor="end" fill="#8abce7">13%</text></g>
+<circle cx="854" cy="528" r="4" fill="#4d9cdf"/><circle cx="854" cy="546" r="4" fill="#6fd6ae"/>
+<path d="M35 623h1130l-39 22H74l-39-22Z" fill="#607c96" opacity=".75"/>
+<rect x="506" y="628" width="188" height="5" rx="2.5" fill="#27445f"/>
+</svg>

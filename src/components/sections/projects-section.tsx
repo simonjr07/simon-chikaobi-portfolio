@@ -33,7 +33,7 @@ export function ProjectsSection() {
                   alt={project.image.alt}
                   fill
                   sizes="(max-width: 760px) 92vw, (max-width: 1100px) 44vw, 560px"
-                  className="project-image"
+                  className={`project-image ${project.slug !== "maison-vale" ? `project-image--full-preview project-image--${project.slug}` : ""}`}
                 />
                 <span className="project-index">0{index + 1} / 04</span>
                 <span className="project-image-action" aria-hidden="true">

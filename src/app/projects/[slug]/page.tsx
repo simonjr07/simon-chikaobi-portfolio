@@ -94,7 +94,7 @@ export default async function ProjectCaseStudy({
               fill
               sizes="(max-width: 1200px) 94vw, 1200px"
               priority
-              className="case-study-image"
+              className={`case-study-image ${project.slug !== "maison-vale" ? `case-study-image--full-preview case-study-image--${project.slug}` : ""}`}
             />
           </div>
           <figcaption>{project.image.caption}</figcaption>
@@ -146,7 +146,7 @@ export default async function ProjectCaseStudy({
                 alt={project.operationsImage.alt}
                 fill
                 sizes="(max-width: 1200px) 94vw, 1200px"
-                className="case-study-image"
+                className={`case-study-image ${project.slug !== "maison-vale" ? `case-study-image--full-preview case-study-image--${project.slug}` : ""}`}
               />
             </div>
             <figcaption>{project.operationsImage.caption}</figcaption>

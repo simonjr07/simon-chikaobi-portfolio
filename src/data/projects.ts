@@ -45,9 +45,9 @@ export const projects: readonly PortfolioProject[] = [
     workflow:
       "Visitors browse published pages and can submit an explicitly fictional enquiry without an account. Staff review leads, update their status, and add private notes. Administrators can also assign leads and manage published content and staff accounts.",
     image: {
-      src: "/images/projects/nexaservice.png",
-      alt: "NexaService public website explaining its fictional workplace-services approach.",
-      caption: "Public-facing service website",
+      src: "/images/projects/nexaservice-services-real.webp",
+      alt: "NexaService Solutions services page with its dark teal hero introducing workplace support services.",
+      caption: "Public-facing services website",
     },
     operationsImage: {
       src: "/images/projects/nexaservice-operations.png",
