@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SC">
+  <rect width="64" height="64" rx="14" fill="#78A9D8"/>
+  <text
+    x="32"
+    y="42"
+    fill="#F1F4F3"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="27"
+    font-weight="800"
+    letter-spacing="-2.2"
+    text-anchor="middle"
+  >SC</text>
+</svg>
