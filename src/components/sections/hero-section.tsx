@@ -35,7 +35,7 @@ export function HeroSection() {
             AVAILABLE FOR INTERNATIONAL PROJECTS
           </div>
 
-          <p className="hero-eyebrow">INDEPENDENT DEVELOPER / LAGOS, NIGERIA</p>
+          <p className="hero-eyebrow">BUSINESS WEBSITES / WEB APPLICATIONS</p>
 
           <h1 className="hero-title" id="hero-title">
             Building digital experiences and software that move{" "}
