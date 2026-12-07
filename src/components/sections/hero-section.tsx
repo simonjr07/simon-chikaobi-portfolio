@@ -1,11 +1,10 @@
 import {
-  ArrowDown,
-  ArrowDownRight,
-  ArrowUpRight,
+  ArrowRight,
   Github,
   Linkedin,
   Mail,
 } from "lucide-react";
+import { HeroTerminal } from "@/components/sections/hero-terminal";
 
 const socialLinks = [
   {
@@ -30,34 +29,31 @@ export function HeroSection() {
     <section className="hero-section page-shell" id="home" aria-labelledby="hero-title">
       <div className="hero-grid">
         <div className="hero-copy">
-          <div className="availability-label">
-            <span className="availability-indicator" />
-            AVAILABLE FOR INTERNATIONAL PROJECTS
-          </div>
-
-          <p className="hero-eyebrow">BUSINESS WEBSITES / WEB APPLICATIONS</p>
-
           <h1 className="hero-title" id="hero-title">
-            Building digital experiences and software that move{" "}
-            <span>businesses forward.</span>
+            <span className="hero-greeting">
+              Hi, I&apos;m Simon
+            </span>
+            <span className="hero-name hero-surname">Chikaobi</span>
           </h1>
 
+          <p className="hero-role">Full-Stack Web Developer</p>
+
           <p className="hero-description">
-            I&apos;m Simon Chikaobi, a full-stack web developer specialising in
-            modern business websites and web applications. I build
-            customer-facing experiences and the functionality behind them, from
-            e-commerce and booking systems to dashboards and custom business
-            tools.
+            I build and improve modern, responsive websites and web
+            applications for businesses. From company and service websites to
+            e-commerce stores, booking systems, and custom dashboards, I create
+            clear customer experiences and practical functionality that
+            supports the way a business works.
           </p>
 
           <div className="hero-actions">
             <a className="button-primary" href="#projects">
-              Explore my work
-              <ArrowDownRight size={17} strokeWidth={1.8} />
+              View My Work
+              <ArrowRight size={18} strokeWidth={1.9} />
             </a>
             <a className="button-secondary" href="#contact">
-              Discuss a project
-              <ArrowUpRight size={17} strokeWidth={1.8} />
+              <Mail size={18} strokeWidth={1.8} />
+              Get in Touch
             </a>
           </div>
 
@@ -70,81 +66,17 @@ export function HeroSection() {
                 target={href.startsWith("http") ? "_blank" : undefined}
                 rel={href.startsWith("http") ? "noreferrer" : undefined}
               >
-                <Icon size={16} strokeWidth={1.8} aria-hidden="true" />
+                <Icon size={19} strokeWidth={1.9} aria-hidden="true" />
                 <span>{label}</span>
               </a>
             ))}
           </div>
         </div>
 
-        <div className="hero-visual" aria-label="Developer profile terminal">
-          <div className="profile-terminal">
-            <div className="terminal-topbar">
-              <div className="terminal-window-dots" aria-hidden="true">
-                <span />
-                <span />
-                <span />
-              </div>
-              <span className="terminal-filename">simon.profile</span>
-              <span className="terminal-language">PROFILE</span>
-            </div>
-
-            <div className="terminal-content">
-              <div className="terminal-intro">
-                <span className="terminal-prompt">~/profile</span>
-                <span className="terminal-divider" />
-                <span className="terminal-muted">developer overview</span>
-              </div>
-
-              <div className="terminal-identity">
-                <span className="terminal-comment">{"// A little about my work"}</span>
-                <p className="terminal-name">Simon Chikaobi</p>
-                <p className="terminal-role">Full-Stack Web Developer</p>
-              </div>
-
-              <div className="terminal-details">
-                <div className="terminal-detail-row">
-                  <span className="terminal-key">focus</span>
-                  <span className="terminal-value">
-                    Business websites &amp; web apps
-                  </span>
-                </div>
-                <div className="terminal-detail-row">
-                  <span className="terminal-key">frontend</span>
-                  <span className="terminal-value">React · Next.js</span>
-                </div>
-                <div className="terminal-detail-row">
-                  <span className="terminal-key">backend</span>
-                  <span className="terminal-value">Node.js · APIs</span>
-                </div>
-                <div className="terminal-detail-row">
-                  <span className="terminal-key">data</span>
-                  <span className="terminal-value">PostgreSQL · MongoDB</span>
-                </div>
-              </div>
-
-              <div className="terminal-footer">
-                <span className="terminal-footer-mark">
-                  <span className="terminal-footer-dot" />
-                  Building with intention
-                </span>
-                <span className="terminal-footer-code">SC / 001</span>
-              </div>
-            </div>
-          </div>
-
-          <div className="visual-caption">
-            <span>DESIGN THINKING</span>
-            <span className="caption-line" />
-            <span>ENGINEERING</span>
-          </div>
+        <div className="hero-visual">
+          <HeroTerminal />
         </div>
       </div>
-
-      <a href="#about" className="hero-scroll-cue" aria-label="Scroll to About">
-        <span>SCROLL TO EXPLORE</span>
-        <ArrowDown size={15} strokeWidth={1.7} />
-      </a>
     </section>
   );
 }

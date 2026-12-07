@@ -11,6 +11,7 @@ declare module "lucide-react" {
 
   export const ArrowDown: LucideIcon;
   export const ArrowDownRight: LucideIcon;
+  export const ArrowRight: LucideIcon;
   export const ArrowUpRight: LucideIcon;
   export const Github: LucideIcon;
   export const Linkedin: LucideIcon;

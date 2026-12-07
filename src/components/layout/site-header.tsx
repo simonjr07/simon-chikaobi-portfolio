@@ -57,10 +57,13 @@ export function SiteHeader() {
           aria-label="Simon Chikaobi, back to top"
           onClick={closeMenu}
         >
-          <span className="brand-name">
-            SIMON CHIKAOBI<span className="brand-dot">.</span>
+          <span className="brand-monogram" aria-hidden="true">SC</span>
+          <span className="brand-copy">
+            <span className="brand-name">
+              SIMON CHIKAOBI<span className="brand-dot">.</span>
+            </span>
+            <span className="brand-role">FULL-STACK WEB DEVELOPER</span>
           </span>
-          <span className="brand-role">FULL-STACK WEB DEVELOPER</span>
         </a>
 
         <button
