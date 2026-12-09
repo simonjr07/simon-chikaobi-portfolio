@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Github } from "lucide-react";
+import { GithubBrandIcon } from "@/components/ui/brand-icons";
 import { projects } from "@/data/projects";
 
 export function ProjectsSection() {
@@ -81,7 +81,7 @@ export function ProjectsSection() {
                   rel="noreferrer"
                   aria-label={`View ${project.name} on GitHub`}
                 >
-                  <Github size={14} aria-hidden="true" />
+                  <GithubBrandIcon size={14} aria-hidden="true" />
                   GitHub
                 </a>
               </div>

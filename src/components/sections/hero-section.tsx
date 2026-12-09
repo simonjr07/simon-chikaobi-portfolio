@@ -1,21 +1,17 @@
-import {
-  ArrowRight,
-  Github,
-  Linkedin,
-  Mail,
-} from "lucide-react";
+import { ArrowRight, Mail } from "lucide-react";
+import { GithubBrandIcon, LinkedinBrandIcon } from "@/components/ui/brand-icons";
 import { HeroTerminal } from "@/components/sections/hero-terminal";
 
 const socialLinks = [
   {
     label: "GitHub",
     href: "https://github.com/simonjr07",
-    icon: Github,
+    icon: GithubBrandIcon,
   },
   {
     label: "LinkedIn",
     href: "https://www.linkedin.com/in/simon-chikaobi-286166373/",
-    icon: Linkedin,
+    icon: LinkedinBrandIcon,
   },
   {
     label: "Email",

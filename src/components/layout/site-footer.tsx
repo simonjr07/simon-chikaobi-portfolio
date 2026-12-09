@@ -1,4 +1,5 @@
-import { Github, Linkedin, Mail } from "lucide-react";
+import { Mail } from "lucide-react";
+import { GithubBrandIcon, LinkedinBrandIcon } from "@/components/ui/brand-icons";
 
 const footerNavigation = [
   { label: "About", href: "#about" },
@@ -45,7 +46,7 @@ export function SiteFooter() {
               aria-label="GitHub (opens in a new tab)"
               title="GitHub"
             >
-              <Github size={21} strokeWidth={2} aria-hidden="true" />
+              <GithubBrandIcon size={21} aria-hidden="true" />
             </a>
             <a
               href="https://www.linkedin.com/in/simon-chikaobi-286166373/"
@@ -54,7 +55,7 @@ export function SiteFooter() {
               aria-label="LinkedIn (opens in a new tab)"
               title="LinkedIn"
             >
-              <Linkedin size={21} strokeWidth={2} aria-hidden="true" />
+              <LinkedinBrandIcon size={21} aria-hidden="true" />
             </a>
             <a
               href="mailto:simonchikaobi.work@gmail.com"
