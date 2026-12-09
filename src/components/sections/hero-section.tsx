@@ -29,6 +29,11 @@ export function HeroSection() {
     <section className="hero-section page-shell" id="home" aria-labelledby="hero-title">
       <div className="hero-grid">
         <div className="hero-copy">
+          <div className="availability-label" role="status">
+            <span className="availability-indicator" aria-hidden="true" />
+            <span>AVAILABLE FOR FREELANCE PROJECTS</span>
+          </div>
+
           <h1 className="hero-title" id="hero-title">
             <span className="hero-greeting">
               Hi, I&apos;m Simon

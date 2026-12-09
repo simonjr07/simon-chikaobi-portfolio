@@ -17,7 +17,7 @@ const services = [
     examples: [{ name: "NexaService", slug: "nexaservice" }],
     image: {
       src: "/images/services/business-websites.svg",
-      alt: "A responsive business website design shown across desktop and mobile layouts, with navigation, service sections, and clear contact calls to action.",
+      alt: "A responsive business website mockup with a warm neutral interface, clear service messaging, and desktop and mobile layouts.",
     },
   },
   {
@@ -37,7 +37,7 @@ const services = [
     ],
     image: {
       src: "/images/services/custom-dashboard.svg",
-      alt: "A detailed operations dashboard with a navigation sidebar, business metrics, order activity chart, and completion summary.",
+      alt: "A dark operations dashboard with contrasting KPI cards, an activity chart, and a work-status summary.",
     },
   },
   {
@@ -58,7 +58,7 @@ const services = [
     ],
     image: {
       src: "/images/services/booking-commerce.svg",
-      alt: "A booking workflow interface showing service selection, appointment steps, a calendar, and booking summary.",
+      alt: "A booking and commerce interface with service selection, a date picker, an appointment summary, and warm neutral styling.",
     },
   },
   {
@@ -78,7 +78,7 @@ const services = [
     ],
     image: {
       src: "/images/services/app-improvements.svg",
-      alt: "A before-and-after application interface comparison showing a clearer layout, improved workflow, and quality enhancements.",
+      alt: "A before-and-after application interface comparison showing a cluttered legacy layout redesigned with clearer hierarchy and workflow indicators.",
     },
   },
 ];
