@@ -13,19 +13,19 @@ const principles = [
     number: "01",
     title: "Understand the problem",
     description:
-      "Start with the people, context, and workflow. The right solution comes from understanding what needs to work better.",
+      "Understand the client's goals, audience, existing workflow, and what needs to be improved.",
   },
   {
     number: "02",
-    title: "Build with intention",
+    title: "Plan and build with intention",
     description:
-      "Choose a clear structure and make deliberate decisions across the interface, application logic, and data.",
+      "Establish the structure, choose the right tools, and build the website or application around the requirements.",
   },
   {
     number: "03",
-    title: "Value quality and maintainability",
+    title: "Test and refine",
     description:
-      "Consider validation, edge cases, and how the product can be understood, reviewed, and improved over time.",
+      "Validate important functionality, handle edge cases, and refine the experience before handover.",
   },
 ];
 
@@ -42,10 +42,10 @@ export function AboutSection() {
               sizes="(max-width: 760px) 84vw, (max-width: 1100px) 40vw, 360px"
               className="about-portrait"
             />
-            <div className="about-portrait-label">
-              <span className="about-portrait-label-dot" />
-              SIMON CHIKAOBI
-            </div>
+          </div>
+          <div className="about-portrait-label">
+            <span className="about-portrait-label-dot" />
+            SIMON CHIKAOBI
           </div>
 
           <dl className="about-snapshot">
@@ -65,28 +65,29 @@ export function AboutSection() {
           </h2>
 
           <div className="about-prose">
-            <p className="about-greeting">Hi, I&apos;m Simon Chikaobi.</p>
             <p>
-              I&apos;m a full-stack web developer focused on building modern
-              business websites and web applications.
+              I approach each project by first understanding the business,
+              the people using it, and what needs to work better. Sometimes
+              that means improving a website&apos;s structure, content and
+              navigation; other times it means mapping out the steps behind a
+              booking, an order, or an internal business workflow.
             </p>
             <p>
-              I enjoy turning practical problems into useful digital
-              experiences, from customer-facing websites and e-commerce
-              platforms to booking systems, dashboards and custom business
-              tools.
+              From there, I focus on making the experience straightforward
+              for visitors and dependable behind the scenes. I value
+              responsive layouts, clear interactions, thoughtful data
+              handling, and code that can be understood and maintained.
             </p>
             <p>
-              My approach is to understand the problem first, establish a
-              clear structure, and build solutions that are functional,
-              maintainable and thoughtfully presented. I pay attention to both
-              the experience people interact with and the technology working
-              behind it.
+              I also believe good collaboration comes from clear
+              communication, practical decisions, and regular feedback, so
+              the work stays aligned with the actual needs of the project.
             </p>
             <p>
-              The four projects in this portfolio are independent
-              demonstrations of my development capabilities and the
-              engineering decisions behind them.
+              The four projects in this portfolio are self-initiated
+              demonstrations, not paid client engagements. They explore the
+              kinds of business challenges I enjoy working on and show the
+              thinking behind the solutions.
             </p>
           </div>
 
@@ -102,7 +103,7 @@ export function AboutSection() {
           <div>
             <p className="section-eyebrow">HOW I APPROACH THE WORK</p>
             <h3 className="about-principles-title">
-              Thoughtful decisions, from first idea to finished product.
+              Thoughtful work, from problem to product.
             </h3>
           </div>
           <p className="about-principles-intro">

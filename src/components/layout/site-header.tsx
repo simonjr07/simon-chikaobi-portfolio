@@ -16,32 +16,44 @@ export function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
-    const sectionElements = navigation
-      .map(({ href }) => document.querySelector<HTMLElement>(href))
-      .filter((section): section is HTMLElement => section !== null);
+    const sectionElements = [
+      document.querySelector<HTMLElement>("#home"),
+      ...navigation.map(({ href }) =>
+        document.querySelector<HTMLElement>(href),
+      ),
+    ].filter((section): section is HTMLElement => section !== null);
 
-    const home = document.querySelector<HTMLElement>("#home");
-    if (home) sectionElements.unshift(home);
+    let animationFrame = 0;
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visibleSections = entries
-          .filter((entry) => entry.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+    const updateActiveSection = () => {
+      const activationLine = window.innerHeight * 0.34;
+      let currentSection = sectionElements[0]?.id ?? "home";
 
-        if (visibleSections[0]) {
-          setActiveSection(visibleSections[0].target.id);
+      for (const section of sectionElements) {
+        if (section.getBoundingClientRect().top <= activationLine) {
+          currentSection = section.id;
+        } else {
+          break;
         }
-      },
-      {
-        rootMargin: "-22% 0px -62% 0px",
-        threshold: [0, 0.15, 0.3, 0.6],
-      },
-    );
+      }
 
-    sectionElements.forEach((section) => observer.observe(section));
+      setActiveSection(currentSection);
+    };
 
-    return () => observer.disconnect();
+    const scheduleUpdate = () => {
+      window.cancelAnimationFrame(animationFrame);
+      animationFrame = window.requestAnimationFrame(updateActiveSection);
+    };
+
+    updateActiveSection();
+    window.addEventListener("scroll", scheduleUpdate, { passive: true });
+    window.addEventListener("resize", scheduleUpdate);
+
+    return () => {
+      window.cancelAnimationFrame(animationFrame);
+      window.removeEventListener("scroll", scheduleUpdate);
+      window.removeEventListener("resize", scheduleUpdate);
+    };
   }, []);
 
   function closeMenu() {
@@ -57,10 +69,13 @@ export function SiteHeader() {
           aria-label="Simon Chikaobi, back to top"
           onClick={closeMenu}
         >
-          <span className="brand-name">
-            SIMON CHIKAOBI<span className="brand-dot">.</span>
+          <span className="brand-monogram" aria-hidden="true">SC</span>
+          <span className="brand-copy">
+            <span className="brand-name">
+              SIMON CHIKAOBI<span className="brand-dot">.</span>
+            </span>
+            <span className="brand-role">FULL-STACK WEB DEVELOPER</span>
           </span>
-          <span className="brand-role">FULL-STACK WEB DEVELOPER</span>
         </a>
 
         <button

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+<defs>
+  <linearGradient id="dash-bg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse"><stop stop-color="#E7ECEB"/><stop offset="1" stop-color="#D4DEDC"/></linearGradient>
+  <linearGradient id="dash-panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#202D38"/><stop offset="1" stop-color="#17232D"/></linearGradient>
+  <linearGradient id="dash-blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#74B6DC"/><stop offset="1" stop-color="#4E91B3"/></linearGradient>
+  <filter id="dash-shadow" x="-20%" y="-25%" width="140%" height="155%"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="675" rx="26" fill="url(#dash-bg)"/>
+<ellipse cx="603" cy="632" rx="470" ry="24" fill="#1B2930" opacity=".18" filter="url(#dash-shadow)"/>
+<!-- Dashboard frame -->
+<rect x="48" y="50" width="1104" height="568" rx="22" fill="#15212A"/>
+<rect x="60" y="62" width="1080" height="544" rx="15" fill="url(#dash-panel)"/>
+<!-- top bar -->
+<path d="M75 62h1050a15 15 0 0 1 15 15v39H60V77a15 15 0 0 1 15-15Z" fill="#2C3A44"/>
+<circle cx="88" cy="88" r="5.5" fill="#D9857A"/><circle cx="108" cy="88" r="5.5" fill="#D3B56E"/><circle cx="128" cy="88" r="5.5" fill="#83B99A"/>
+<rect x="166" y="76" width="450" height="23" rx="11.5" fill="#1B2832" stroke="#4A5B66"/>
+<text x="184" y="92" fill="#B7C4CA" font-family="Arial,sans-serif" font-size="11">workspace.yourbusiness.com / overview</text>
+<circle cx="1071" cy="88" r="13" fill="#3A4A54"/><path d="M1066 88h10m-5-5v10" stroke="#CBD6D9" stroke-width="1.6" stroke-linecap="round"/>
+<!-- Sidebar -->
+<rect x="60" y="116" width="218" height="490" fill="#1B2933"/>
+<rect x="86" y="143" width="34" height="34" rx="9" fill="#3E6F72"/>
+<path d="M96 165v-10l7-6 7 6v10m-10 0v-7h6v7" stroke="#F0F6F1" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="133" y="165" fill="#F0F3F1" font-family="Arial,sans-serif" font-size="17" font-weight="700">Operations</text>
+<rect x="82" y="201" width="174" height="42" rx="8" fill="#344C59"/>
+<rect x="96" y="214" width="15" height="15" rx="3" stroke="#C9D9DD" stroke-width="1.5"/>
+<path d="M99 224h9m-4-7v7" stroke="#C9D9DD" stroke-width="1.3"/>
+<text x="122" y="228" fill="#F4F7F6" font-family="Arial,sans-serif" font-size="13" font-weight="700">Overview</text>
+<g fill="#A8B7BC" font-family="Arial,sans-serif" font-size="13"><text x="122" y="284">Orders</text><text x="122" y="329">Bookings</text><text x="122" y="374">Customers</text><text x="122" y="419">Inventory</text><text x="122" y="464">Reports</text><text x="122" y="509">Settings</text></g>
+<g stroke="#7F959F" stroke-width="1.6" opacity=".9"><rect x="96" y="269" width="15" height="15" rx="3"/><rect x="96" y="314" width="15" height="15" rx="3"/><rect x="96" y="359" width="15" height="15" rx="3"/><rect x="96" y="404" width="15" height="15" rx="3"/><rect x="96" y="449" width="15" height="15" rx="3"/><rect x="96" y="494" width="15" height="15" rx="3"/></g>
+<rect x="82" y="550" width="174" height="1" fill="#354650"/>
+<circle cx="101" cy="575" r="13" fill="#536D67"/><text x="101" y="579" text-anchor="middle" fill="#F0F4F1" font-family="Arial,sans-serif" font-size="10" font-weight="700">SC</text>
+<text x="123" y="573" fill="#E6ECE9" font-family="Arial,sans-serif" font-size="10" font-weight="700">Workspace</text><text x="123" y="586" fill="#8FA1A7" font-family="Arial,sans-serif" font-size="9">Administrator</text>
+<!-- Main heading -->
+<text x="309" y="157" fill="#F0F4F2" font-family="Arial,sans-serif" font-size="25" font-weight="700">Business overview</text>
+<text x="309" y="181" fill="#A8B8BC" font-family="Arial,sans-serif" font-size="12">A clearer view of the work happening across your business</text>
+<rect x="941" y="137" width="170" height="34" rx="7" fill="#2A3943" stroke="#4A5C65"/>
+<text x="958" y="158" fill="#D9E2E1" font-family="Arial,sans-serif" font-size="11">Last 30 days  ▾</text>
+<!-- KPI cards -->
+<g>
+ <rect x="308" y="207" width="244" height="103" rx="11" fill="#293B46" stroke="#3C505A"/>
+ <rect x="568" y="207" width="244" height="103" rx="11" fill="#293B46" stroke="#3C505A"/>
+ <rect x="828" y="207" width="283" height="103" rx="11" fill="#293B46" stroke="#3C505A"/>
+ <rect x="329" y="226" width="28" height="28" rx="8" fill="#365C68"/><path d="M337 241h12m-10-5h8m-5-5v10" stroke="#A6D6E5" stroke-width="1.5" stroke-linecap="round"/>
+ <rect x="589" y="226" width="28" height="28" rx="8" fill="#31594E"/><path d="M595 240h16m-13-5h10" stroke="#A5DFC1" stroke-width="1.5" stroke-linecap="round"/>
+ <rect x="849" y="226" width="28" height="28" rx="8" fill="#62533F"/><path d="M856 245v-8h14v8m-11-11h8" stroke="#E7C48B" stroke-width="1.5" stroke-linejoin="round"/>
+ <g fill="#AEBFC3" font-family="Arial,sans-serif" font-size="10" font-weight="700"><text x="367" y="239">TOTAL ORDERS</text><text x="627" y="239">ACTIVE BOOKINGS</text><text x="887" y="239">MONTHLY REVENUE</text></g>
+ <g fill="#F2F5F3" font-family="Arial,sans-serif" font-size="29" font-weight="700"><text x="329" y="282">1,284</text><text x="589" y="282">428</text><text x="849" y="282">$24.8k</text></g>
+ <g fill="#86D6B2" font-family="Arial,sans-serif" font-size="10" font-weight="700"><text x="329" y="298">↗ 12.6% this month</text><text x="589" y="298">↗ 8.4% this month</text></g>
+ <text x="849" y="298" fill="#E6C68F" font-family="Arial,sans-serif" font-size="10" font-weight="700">↗ 15.9% this month</text>
+</g>
+<!-- Activity chart -->
+<rect x="308" y="329" width="520" height="244" rx="11" fill="#22333E" stroke="#3A505B"/>
+<text x="333" y="364" fill="#EEF3F1" font-family="Arial,sans-serif" font-size="16" font-weight="700">Activity over time</text>
+<text x="333" y="385" fill="#91A4AA" font-family="Arial,sans-serif" font-size="10">Weekly order activity</text>
+<g stroke="#3A4E58" stroke-width="1"><path d="M339 424h462M339 462h462M339 500h462M339 538h462"/></g>
+<path d="M357 491 398 475 439 483 480 448 521 462 562 425 603 439 644 403 685 387 726 369 777 354" stroke="#76B9DB" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M357 491 398 475 439 483 480 448 521 462 562 425 603 439 644 403 685 387 726 369 777 354V538H357Z" fill="#5EA4C4" opacity=".12"/>
+<g fill="#83C2DF" stroke="#22333E" stroke-width="3"><circle cx="357" cy="491" r="5"/><circle cx="398" cy="475" r="5"/><circle cx="439" cy="483" r="5"/><circle cx="480" cy="448" r="5"/><circle cx="521" cy="462" r="5"/><circle cx="562" cy="425" r="5"/><circle cx="603" cy="439" r="5"/><circle cx="644" cy="403" r="5"/><circle cx="685" cy="387" r="5"/><circle cx="726" cy="369" r="5"/><circle cx="777" cy="354" r="5"/></g>
+<g fill="#8FA4AA" font-family="Arial,sans-serif" font-size="9"><text x="348" y="558">NOV 07</text><text x="433" y="558">NOV 14</text><text x="515" y="558">NOV 21</text><text x="597" y="558">NOV 28</text><text x="679" y="558">DEC 05</text><text x="753" y="558">DEC 12</text></g>
+<!-- Right status panel -->
+<rect x="845" y="329" width="266" height="244" rx="11" fill="#22333E" stroke="#3A505B"/>
+<text x="869" y="364" fill="#EEF3F1" font-family="Arial,sans-serif" font-size="16" font-weight="700">Work status</text>
+<circle cx="978" cy="449" r="57" stroke="#3B515B" stroke-width="15"/>
+<circle cx="978" cy="449" r="57" stroke="#73C5A0" stroke-width="15" stroke-dasharray="270 358" transform="rotate(-90 978 449)" stroke-linecap="round"/>
+<text x="978" y="455" text-anchor="middle" fill="#F1F5F2" font-family="Arial,sans-serif" font-size="24" font-weight="700">76%</text>
+<circle cx="876" cy="536" r="4" fill="#73C5A0"/><text x="890" y="540" fill="#B8C6C8" font-family="Arial,sans-serif" font-size="10">Completed</text><text x="1083" y="540" text-anchor="end" fill="#8DDBB7" font-family="Arial,sans-serif" font-size="10" font-weight="700">76%</text>
+<circle cx="876" cy="555" r="4" fill="#D6B16F"/><text x="890" y="559" fill="#B8C6C8" font-family="Arial,sans-serif" font-size="10">In progress</text><text x="1083" y="559" text-anchor="end" fill="#E4C88F" font-family="Arial,sans-serif" font-size="10" font-weight="700">18%</text>
+</svg>

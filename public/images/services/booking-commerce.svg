@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+<defs>
+ <linearGradient id="book-bg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse"><stop stop-color="#F2EAE2"/><stop offset="1" stop-color="#E2E9E0"/></linearGradient>
+ <linearGradient id="book-photo" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E7C4AE"/><stop offset=".55" stop-color="#D1B49B"/><stop offset="1" stop-color="#8E9B81"/></linearGradient>
+ <filter id="book-shadow" x="-20%" y="-25%" width="150%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<rect width="1200" height="675" rx="26" fill="url(#book-bg)"/>
+<circle cx="1075" cy="90" r="150" fill="#C77B61" opacity=".10"/>
+<circle cx="112" cy="600" r="165" fill="#82967C" opacity=".12"/>
+<ellipse cx="603" cy="620" rx="475" ry="24" fill="#4A453D" opacity=".16" filter="url(#book-shadow)"/>
+<!-- Browser shell -->
+<rect x="50" y="48" width="1100" height="572" rx="22" fill="#29302B"/>
+<rect x="61" y="59" width="1078" height="550" rx="15" fill="#F9F8F4"/>
+<path d="M76 59h1048a15 15 0 0 1 15 15v37H61V74a15 15 0 0 1 15-15Z" fill="#E9E6DE"/>
+<circle cx="87" cy="84" r="5.5" fill="#DB8877"/><circle cx="107" cy="84" r="5.5" fill="#D7B66D"/><circle cx="127" cy="84" r="5.5" fill="#7FA58A"/>
+<rect x="164" y="73" width="447" height="21" rx="10.5" fill="#F9F8F4" stroke="#D1D5CC"/>
+<text x="182" y="87" fill="#7D8980" font-family="Arial,sans-serif" font-size="10">appointments.yourbusiness.com</text>
+<!-- App nav -->
+<rect x="61" y="111" width="1078" height="60" fill="#FFFFFF"/>
+<circle cx="101" cy="141" r="16" fill="#E9DAD0"/><path d="M94 145c0-10 14-10 14 0m-7-9a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z" stroke="#A96752" stroke-width="1.7"/>
+<text x="128" y="146" fill="#2E3832" font-family="Arial,sans-serif" font-size="16" font-weight="700">Studio &amp; Shop</text>
+<g fill="#717C72" font-family="Arial,sans-serif" font-size="11"><text x="793" y="145">Services</text><text x="862" y="145">Shop</text><text x="909" y="145">About</text></g>
+<rect x="1003" y="127" width="105" height="29" rx="6" fill="#A96752"/>
+<text x="1055" y="145" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="10" font-weight="700">MY ACCOUNT</text>
+<!-- step line -->
+<path d="M217 210h685" stroke="#D8D8CE" stroke-width="2"/>
+<g><circle cx="217" cy="210" r="16" fill="#A96752"/><circle cx="445" cy="210" r="16" fill="#E5DCD2"/><circle cx="673" cy="210" r="16" fill="#E5DCD2"/><circle cx="901" cy="210" r="16" fill="#E5DCD2"/></g>
+<g font-family="Arial,sans-serif" font-size="11" font-weight="700" text-anchor="middle"><text x="217" y="214" fill="#FFFFFF">1</text><text x="445" y="214" fill="#796F66">2</text><text x="673" y="214" fill="#796F66">3</text><text x="901" y="214" fill="#796F66">4</text></g>
+<g fill="#6E776E" font-family="Arial,sans-serif" font-size="10" text-anchor="middle"><text x="217" y="239">Choose</text><text x="445" y="239">Schedule</text><text x="673" y="239">Your details</text><text x="901" y="239">Confirm</text></g>
+<!-- left services panel -->
+<rect x="91" y="264" width="455" height="305" rx="13" fill="#FFFFFF" stroke="#E3E2D9"/>
+<text x="116" y="301" fill="#303A33" font-family="Arial,sans-serif" font-size="19" font-weight="700">Choose your experience</text>
+<text x="116" y="322" fill="#879087" font-family="Arial,sans-serif" font-size="11">Select the service that suits you best</text>
+<!-- Service 1 -->
+<rect x="112" y="341" width="413" height="61" rx="9" fill="#F7F0EA" stroke="#C58A72" stroke-width="1.7"/>
+<rect x="126" y="352" width="40" height="39" rx="6" fill="#E7C9B6"/><path d="M139 378c3-10 11-18 17-21-1 9-5 16-17 21Z" fill="#82977E"/><path d="M140 382c-1-8-4-14-8-18 0 8 2 14 8 18Z" fill="#A8AE90"/>
+<text x="183" y="366" fill="#354038" font-family="Arial,sans-serif" font-size="12" font-weight="700">Signature appointment</text>
+<text x="183" y="383" fill="#8D8278" font-family="Arial,sans-serif" font-size="10">45 minutes  ·  From $65</text>
+<circle cx="500" cy="371" r="9" fill="#A96752"/><path d="m496 371 3 3 5-6" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- Service 2 -->
+<rect x="112" y="416" width="413" height="61" rx="9" fill="#FBFAF7" stroke="#E4E3DC"/>
+<rect x="126" y="427" width="40" height="39" rx="6" fill="#E8E5D8"/><circle cx="146" cy="446" r="12" fill="#C9BCA2"/><path d="M137 450q9-15 18 0" stroke="#8B9A7E" stroke-width="3" fill="none"/>
+<text x="183" y="441" fill="#354038" font-family="Arial,sans-serif" font-size="12" font-weight="700">Wellness session</text>
+<text x="183" y="458" fill="#8D8278" font-family="Arial,sans-serif" font-size="10">60 minutes  ·  From $90</text>
+<circle cx="500" cy="446" r="9" stroke="#C8C9BE" stroke-width="1.5"/>
+<!-- Service 3 -->
+<rect x="112" y="491" width="413" height="61" rx="9" fill="#FBFAF7" stroke="#E4E3DC"/>
+<rect x="126" y="502" width="40" height="39" rx="6" fill="#E6DDD4"/><path d="M138 515h16v15h-16z" fill="#A86F58"/><path d="M141 512q5-7 10 0" stroke="#A86F58" stroke-width="2" fill="none"/>
+<text x="183" y="516" fill="#354038" font-family="Arial,sans-serif" font-size="12" font-weight="700">Premium treatment</text>
+<text x="183" y="533" fill="#8D8278" font-family="Arial,sans-serif" font-size="10">75 minutes  ·  From $120</text>
+<circle cx="500" cy="521" r="9" stroke="#C8C9BE" stroke-width="1.5"/>
+<!-- Calendar -->
+<rect x="565" y="264" width="316" height="305" rx="13" fill="#FFFFFF" stroke="#E3E2D9"/>
+<text x="590" y="301" fill="#303A33" font-family="Arial,sans-serif" font-size="19" font-weight="700">Pick a date</text>
+<rect x="589" y="319" width="268" height="36" rx="7" fill="#F5F3ED"/>
+<text x="605" y="342" fill="#4B554C" font-family="Arial,sans-serif" font-size="12" font-weight="700">December 2026</text>
+<path d="m825 331 6 5-6 5m-18-10-6 5 6 5" stroke="#8B968C" stroke-width="1.8" fill="none"/>
+<g fill="#A0A69C" font-family="Arial,sans-serif" font-size="10" text-anchor="middle"><text x="613" y="382">M</text><text x="651" y="382">T</text><text x="689" y="382">W</text><text x="727" y="382">T</text><text x="765" y="382">F</text><text x="803" y="382">S</text><text x="841" y="382">S</text></g>
+<g fill="#4D584F" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">
+ <text x="765" y="418">1</text><text x="803" y="418">2</text><text x="841" y="418">3</text>
+ <text x="613" y="456">4</text><text x="651" y="456">5</text><text x="689" y="456">6</text><text x="727" y="456">7</text><text x="765" y="456">8</text><text x="803" y="456">9</text><text x="841" y="456">10</text>
+ <text x="613" y="494">11</text><text x="651" y="494">12</text><text x="689" y="494">13</text><text x="727" y="494">14</text><text x="765" y="494">15</text><text x="803" y="494">16</text><text x="841" y="494">17</text>
+ <text x="613" y="532">18</text><text x="651" y="532">19</text><text x="689" y="532">20</text><text x="727" y="532">21</text><text x="765" y="532">22</text><text x="803" y="532">23</text><text x="841" y="532">24</text>
+</g>
+<rect x="636" y="470" width="30" height="31" rx="7" fill="#A96752"/>
+<text x="651" y="490" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="12" font-weight="700">12</text>
+<!-- Confirmation panel -->
+<rect x="900" y="264" width="212" height="305" rx="13" fill="#303C35"/>
+<text x="923" y="301" fill="#F3F4EE" font-family="Arial,sans-serif" font-size="16" font-weight="700">Your selection</text>
+<rect x="921" y="319" width="170" height="100" rx="9" fill="url(#book-photo)"/>
+<circle cx="1046" cy="349" r="25" fill="#EAD7C2" opacity=".85"/>
+<rect x="1006" y="345" width="33" height="58" rx="8" fill="#C8A887"/><rect x="1012" y="338" width="21" height="9" rx="3" fill="#7D8D70"/>
+<path d="M1018 403c-10-24-3-40 9-51 7 16 7 33-1 51" fill="#70856D"/>
+<text x="923" y="448" fill="#B7C1B6" font-family="Arial,sans-serif" font-size="10">Selected date</text>
+<text x="923" y="468" fill="#F8F8F3" font-family="Arial,sans-serif" font-size="13" font-weight="700">12 December</text>
+<text x="923" y="495" fill="#B7C1B6" font-family="Arial,sans-serif" font-size="10">Available time</text>
+<text x="923" y="515" fill="#F8F8F3" font-family="Arial,sans-serif" font-size="17" font-weight="700">10:30 AM</text>
+<rect x="921" y="530" width="170" height="27" rx="6" fill="#C77B61"/>
+<text x="1006" y="548" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="10" font-weight="700">CONTINUE  →</text>
+</svg>
